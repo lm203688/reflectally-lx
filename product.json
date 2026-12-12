@@ -1,0 +1,53 @@
+{
+  "name": "Reflectally",
+  "shortName": "Reflectally",
+  "tagline": "Local-first reflection journal with AI weekly reviews",
+  "description": "A 10-minute evening ritual: answer three questions, rate your mood and energy, and see your mood trend over time. Once a week, get an AI review of your own reflections with your own Gemini key. All data stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#7c3aed",
+  "category": "Lifestyle",
+  "price": 12.99,
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Journal every day, with up to 3 AI weekly reviews per month", "aiLimit": "up to 3 AI weekly reviews per month" },
+  "pro": { "text": "Everything in Free, no AI limit, mood and energy trend history, CSV export and entry search", "price": "$12.99 once" },
+  "features": [
+    "Three-question evening journal: what went well, what was hard, what to do differently",
+    "Mood and energy rating (1-5) per entry",
+    "Mood and energy trend line (SVG) over time",
+    "AI weekly review from your own reflections (bring your own Gemini key)",
+    "Full text search across entries (Pro)",
+    "CSV export of your journal (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB); nothing is uploaded" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini - we are not in the middle" },
+    { "label": "Export", "value": "CSV export and full search (Pro)" },
+    { "label": "Price", "value": "$12.99 one-time (Pro); Free tier with a soft AI limit" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "Reflectally vs subscription journal apps",
+    "headers": ["Reflectally", "Subscription journal apps"],
+    "rows": [
+      ["$12.99 once", "$30-60/year"],
+      ["100% on-device journal", "Cloud account required"],
+      ["AI review with your own key", "AI bundled in the subscription"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my journal stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline." },
+    { "q": "How does the AI weekly review work?", "a": "It uses a bring-your-own-key model. Your recent reflections are sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request." },
+    { "q": "Is this therapy or medical advice?", "a": "No. Reflectally is a self-reflection journal and planning aid. The mood trend and AI review are informational; they are not a diagnosis or a substitute for professional support." },
+    { "q": "Is there a free version?", "a": "Yes - journal every day and 3 AI weekly reviews per month are free. Pro removes the AI limit and adds full search and CSV export." },
+    { "q": "How much is Pro?", "a": "$12.99 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + a fully on-device three-question journal + an AI weekly review from your own reflections.",
+  "keywords": ["journal", "reflection journal", "evening journal", "mood tracker", "mood trend", "self reflection", "gratitude journal", "daily reflection", "local", "offline", "privacy", "ai weekly review"],
+  "jsonldType": "SoftwareApplication",
+  "social": "Reflectally: a 10-minute evening reflection journal with mood trends and an AI weekly review from your own entries, $12.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
