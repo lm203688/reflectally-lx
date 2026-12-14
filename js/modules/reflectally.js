@@ -86,7 +86,7 @@ export function makeReflectally(config, ctx) {
 
   async function generateReview(opts) {
     if (!isPro() && aiLimit.remaining() <= 0) {
-      return { ok: false, error: 'AI weekly review limit reached for this month (up to ' + aiLimit.max + '). Pro removes the limit \u2014 coming soon.' };
+      return { ok: false, error: 'AI weekly review limit reached for this month (up to ' + aiLimit.max + '). Pro removes the limit.' };
     }
     const input = await recentText(7);
     const apiKey = (ctx && ctx.settings && ctx.settings.getKey && ctx.settings.getKey()) || '';
@@ -99,7 +99,7 @@ export function makeReflectally(config, ctx) {
   /* ---------- search (Pro) ---------- */
 
   async function search(q) {
-    if (!isPro()) return { ok: false, error: 'Full-text search is a Pro feature \u2014 coming soon.' };
+    if (!isPro()) return { ok: false, error: 'Full-text search is a Pro feature.' };
     const needle = String(q || '').trim().toLowerCase();
     if (!needle) return { ok: false, error: 'Enter a search term.' };
     const rows = await listEntries();
@@ -110,7 +110,7 @@ export function makeReflectally(config, ctx) {
   /* ---------- CSV export (Pro) ---------- */
 
   async function csvExport() {
-    if (!isPro()) return { ok: false, error: 'CSV export is a Pro feature \u2014 coming soon.' };
+    if (!isPro()) return { ok: false, error: 'CSV export is a Pro feature.' };
     const rows = await listEntries();
     if (!rows.length) return { ok: false, error: 'No journal entries to export yet.' };
     const head = 'date,mood,energy,well,hard,differently';
@@ -195,7 +195,7 @@ export function makeReflectally(config, ctx) {
     const q = (x) => el.querySelector('[data-x="' + x + '"]');
     const show = (t) => { q('status').textContent = t || ''; };
     const showData = (t) => { q('dataStatus').textContent = t || ''; };
-    if (!pro) show('Free: up to ' + aiLimit.max + ' AI weekly reviews/month.' + (!cfg.buyoutLink ? ' Pro is coming soon.' : ' Upgrade to Pro for no limit.'));
+    if (!pro) show('Free: up to ' + aiLimit.max + ' AI weekly reviews/month.' + (!cfg.buyoutLink ? '' : ' Upgrade to Pro for no limit.'));
 
     async function renderTrend() {
       const t = await api.trend(30);
